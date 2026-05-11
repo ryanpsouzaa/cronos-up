@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(C:\\\\Users\\\\ryane\\\\.claude\\\\plugins\\\\cache\\\\superpowers-dev\\\\superpowers\\\\5.1.0\\\\scripts\\\\start-server.sh --project-dir \"c:\\\\Users\\\\ryane\\\\Desktop\\\\cronos-up\\\\cronos-web\")"
+    ]
+  }
+}

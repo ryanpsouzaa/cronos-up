@@ -1,0 +1,68 @@
+<h2>Qual layout de login combina mais com o Chronos Up?</h2>
+<p class="subtitle">O projeto tem tema roxo (#aa3bff) com dark mode. Escolha o estilo que melhor representa a identidade do produto.</p>
+
+<div class="cards">
+
+  <div class="card" data-choice="split" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#0f0f17;border-radius:6px;min-height:160px;display:flex;gap:0;overflow:hidden">
+      <!-- Left branding panel -->
+      <div style="flex:1;background:linear-gradient(135deg,#3b1a6e,#1a0a3e);display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;border-radius:4px 0 0 4px">
+        <div style="width:32px;height:32px;background:#aa3bff;border-radius:8px;margin-bottom:8px"></div>
+        <div style="color:#e2c9ff;font-size:11px;font-weight:700;letter-spacing:1px">CHRONOS UP</div>
+        <div style="color:#7c5ca8;font-size:9px;margin-top:4px;text-align:center">Sua jornada acadêmica com IA</div>
+      </div>
+      <!-- Right form panel -->
+      <div style="flex:1;background:#16171d;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:12px;border-radius:0 4px 4px 0">
+        <div style="color:#f3f4f6;font-size:10px;font-weight:600;margin-bottom:12px">Entrar</div>
+        <div style="width:80%;height:8px;background:#2e303a;border-radius:3px;margin-bottom:6px"></div>
+        <div style="width:80%;height:8px;background:#2e303a;border-radius:3px;margin-bottom:8px"></div>
+        <div style="width:80%;height:8px;background:#aa3bff;border-radius:3px"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Split Screen</h3>
+      <p>Painel de branding à esquerda + formulário à direita. Moderno, muito usado em SaaS e apps acadêmicos.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="centered" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#0f0f17;border-radius:6px;min-height:160px;display:flex;align-items:center;justify-content:center">
+      <div style="background:#16171d;border:1px solid #2e303a;border-radius:10px;padding:20px;width:120px;box-shadow:0 0 30px rgba(170,59,255,0.15)">
+        <div style="display:flex;flex-direction:column;align-items:center;margin-bottom:12px">
+          <div style="width:28px;height:28px;background:#aa3bff;border-radius:7px;margin-bottom:6px"></div>
+          <div style="color:#f3f4f6;font-size:9px;font-weight:700;letter-spacing:1px">CHRONOS UP</div>
+        </div>
+        <div style="color:#9ca3af;font-size:8px;margin-bottom:8px">E-mail</div>
+        <div style="width:100%;height:7px;background:#2e303a;border-radius:3px;margin-bottom:6px"></div>
+        <div style="color:#9ca3af;font-size:8px;margin-bottom:4px">Senha</div>
+        <div style="width:100%;height:7px;background:#2e303a;border-radius:3px;margin-bottom:8px"></div>
+        <div style="width:100%;height:7px;background:#aa3bff;border-radius:3px"></div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Card Centralizado</h3>
+      <p>Card flutuante centralizado sobre fundo escuro. Minimalista, elegante, foca 100% no formulário.</p>
+    </div>
+  </div>
+
+  <div class="card" data-choice="fullpage" onclick="toggleSelect(this)">
+    <div class="card-image" style="padding:16px;background:#0f0f17;border-radius:6px;min-height:160px;display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden">
+      <!-- Background glow effect -->
+      <div style="position:absolute;top:-20px;left:50%;transform:translateX(-50%);width:100px;height:100px;background:rgba(170,59,255,0.2);border-radius:50%;filter:blur(20px)"></div>
+      <div style="position:relative;width:100%;max-width:160px;text-align:center">
+        <div style="color:#aa3bff;font-size:10px;font-weight:700;letter-spacing:2px;margin-bottom:4px">CHRONOS UP</div>
+        <div style="color:#6b7280;font-size:8px;margin-bottom:16px">Jornada acadêmica com IA</div>
+        <div style="background:rgba(46,48,58,0.8);border:1px solid rgba(170,59,255,0.3);border-radius:6px;padding:12px;backdrop-filter:blur(4px)">
+          <div style="width:100%;height:7px;background:#2e303a;border-radius:3px;margin-bottom:6px"></div>
+          <div style="width:100%;height:7px;background:#2e303a;border-radius:3px;margin-bottom:8px"></div>
+          <div style="width:100%;height:7px;background:linear-gradient(90deg,#aa3bff,#c084fc);border-radius:3px"></div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>Full Page + Glow</h3>
+      <p>Logo centralizada, glassmorphism no card do form, glow roxo no background. Visual mais "IA/futurista".</p>
+    </div>
+  </div>
+
+</div>
